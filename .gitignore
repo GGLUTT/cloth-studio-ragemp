@@ -1,0 +1,12 @@
+node_modules/
+out/
+dist/
+engine/**/bin/
+engine/**/obj/
+engine/external/
+workspace/
+*.log
+.test-out/
+*.tsbuildinfo
+.env
+
