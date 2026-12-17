@@ -81,4 +81,4 @@ You need your own GTA V game files / DLC packs as input — none are included in
 
 ## Author
 
-[GGLUTT](https://github.com/GGLUTT)
+[GGLUTT](https://github.com/GGLUTT) · Licensed under the [MIT License](LICENSE).
